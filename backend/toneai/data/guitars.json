@@ -1,0 +1,60 @@
+[
+  {
+    "id": "strat_sss",
+    "name": "Strat-style: 3 single-coils, 5-way switch",
+    "controls": [
+      {"label": "Pickup selector", "kind": "switch", "options": ["Bridge", "Bridge + Middle", "Middle", "Middle + Neck", "Neck"]},
+      {"label": "Volume"},
+      {"label": "Tone 1 (neck)"},
+      {"label": "Tone 2 (middle)"}
+    ]
+  },
+  {
+    "id": "strat_hss",
+    "name": "Strat-style with bridge humbucker (HSS), 5-way switch",
+    "controls": [
+      {"label": "Pickup selector", "kind": "switch", "options": ["Bridge humbucker", "Bridge + Middle", "Middle", "Middle + Neck", "Neck"]},
+      {"label": "Volume"},
+      {"label": "Tone 1 (neck)"},
+      {"label": "Tone 2 (middle)"}
+    ]
+  },
+  {
+    "id": "tele",
+    "name": "Tele-style: 2 single-coils, 3-way switch",
+    "controls": [
+      {"label": "Pickup selector", "kind": "switch", "options": ["Bridge", "Bridge + Neck", "Neck"]},
+      {"label": "Volume"},
+      {"label": "Tone"}
+    ]
+  },
+  {
+    "id": "lp_hh",
+    "name": "Les Paul / SG / ES-335 style: 2 humbuckers, 4 knobs",
+    "controls": [
+      {"label": "Pickup selector", "kind": "switch", "options": ["Neck (rhythm)", "Both (middle)", "Bridge (treble)"]},
+      {"label": "Neck volume"},
+      {"label": "Bridge volume"},
+      {"label": "Neck tone"},
+      {"label": "Bridge tone"}
+    ]
+  },
+  {
+    "id": "hh_master",
+    "name": "Modern HH (superstrat, many Schecter/Ibanez/Jackson): master volume + tone",
+    "controls": [
+      {"label": "Pickup selector", "kind": "switch", "options": ["Bridge", "Both", "Neck"]},
+      {"label": "Volume"},
+      {"label": "Tone"}
+    ]
+  },
+  {
+    "id": "acoustic_electric",
+    "name": "Acoustic-electric with onboard preamp",
+    "controls": [
+      {"label": "Volume"},
+      {"label": "Bass"},
+      {"label": "Treble"}
+    ]
+  }
+]

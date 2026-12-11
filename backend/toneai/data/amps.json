@@ -1,0 +1,111 @@
+[
+  {
+    "id": "practice_2band",
+    "name": "Small practice amp: Gain, Volume, Bass, Treble",
+    "controls": [
+      {"label": "Gain"},
+      {"label": "Volume"},
+      {"label": "Bass"},
+      {"label": "Treble"}
+    ]
+  },
+  {
+    "id": "practice_3band",
+    "name": "Practice amp: Gain, Volume, 3-band EQ, Reverb",
+    "controls": [
+      {"label": "Gain"},
+      {"label": "Volume"},
+      {"label": "Bass"},
+      {"label": "Middle"},
+      {"label": "Treble"},
+      {"label": "Reverb"}
+    ]
+  },
+  {
+    "id": "two_channel",
+    "name": "Two-channel amp: Clean and Drive channels",
+    "controls": [
+      {"label": "Channel", "kind": "switch", "options": ["Clean", "Drive"]},
+      {"label": "Clean volume"},
+      {"label": "Drive gain"},
+      {"label": "Drive volume"},
+      {"label": "Bass"},
+      {"label": "Middle"},
+      {"label": "Treble"},
+      {"label": "Reverb"}
+    ]
+  },
+  {
+    "id": "modeling",
+    "name": "Modeling amp: amp-type selector and built-in effects",
+    "controls": [
+      {"label": "Amp type", "kind": "switch", "options": ["Acoustic", "Clean", "Crunch", "Lead", "High gain"]},
+      {"label": "Gain"},
+      {"label": "Volume"},
+      {"label": "Bass"},
+      {"label": "Middle"},
+      {"label": "Treble"},
+      {"label": "Boost / mod level"},
+      {"label": "Delay level"},
+      {"label": "Reverb level"}
+    ]
+  },
+  {
+    "id": "fender_blues_junior",
+    "name": "Fender Blues Junior",
+    "model": "Fender Blues Junior",
+    "controls": [
+      {"label": "Volume"},
+      {"label": "Treble"},
+      {"label": "Bass"},
+      {"label": "Middle"},
+      {"label": "Master"},
+      {"label": "Reverb"},
+      {"label": "Fat switch", "kind": "switch", "options": ["Off", "On"]}
+    ]
+  },
+  {
+    "id": "vox_ac15c1",
+    "name": "Vox AC15C1",
+    "model": "Vox AC15C1",
+    "controls": [
+      {"label": "Input", "kind": "switch", "options": ["Normal", "Top Boost"]},
+      {"label": "Normal volume"},
+      {"label": "Top Boost volume"},
+      {"label": "Treble"},
+      {"label": "Bass"},
+      {"label": "Tone cut"},
+      {"label": "Reverb"},
+      {"label": "Tremolo speed"},
+      {"label": "Tremolo depth"},
+      {"label": "Master"}
+    ]
+  },
+  {
+    "id": "marshall_jcm800_2203",
+    "name": "Marshall JCM800 2203",
+    "model": "Marshall JCM800 2203",
+    "controls": [
+      {"label": "Input", "kind": "switch", "options": ["High", "Low"]},
+      {"label": "Pre-amp volume"},
+      {"label": "Master volume"},
+      {"label": "Presence"},
+      {"label": "Bass"},
+      {"label": "Middle"},
+      {"label": "Treble"}
+    ]
+  },
+  {
+    "id": "fender_deluxe_reverb",
+    "name": "Fender '65 Deluxe Reverb (Vibrato channel)",
+    "model": "Fender '65 Deluxe Reverb",
+    "controls": [
+      {"label": "Volume"},
+      {"label": "Treble"},
+      {"label": "Bass"},
+      {"label": "Reverb"},
+      {"label": "Vibrato speed"},
+      {"label": "Vibrato intensity"}
+    ]
+  }
+]
